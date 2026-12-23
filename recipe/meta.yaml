@@ -1,5 +1,5 @@
 {% set name = "conllu" %}
-{% set version = "6.1.1" %}
+{% set version = "6.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 source:
   fn: {{ name }}-{{ version }}.tar.gz
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 9e844493ddb0f2d821290045ec4a087d3e8ad97b93eb22f113e2e157d79e3335
+  sha256: 76c3924936cd3160524c34e53bb9516d491e661dcc39182fb3c13d5d5239eb18
 
 build:
   noarch: python
